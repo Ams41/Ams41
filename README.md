@@ -1,16 +1,20 @@
-## Hi there 👋
+# Ams41
 
-<!--
-**Ams41/Ams41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Arabic localization for apps and software** | **تعريب البرامج والتطبيقات**
 
-Here are some ideas to get you started:
+I help developers bring their products to Arabic-speaking users.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I offer
+- Arabic translation of app UI, websites and documentation
+- RTL (right-to-left) layout support and testing
+- Review of existing Arabic translations for accuracy and natural wording
+
+## ما أقدمه
+- تعريب واجهات التطبيقات والمواقع والتوثيق
+- دعم اتجاه الكتابة من اليمين لليسار (RTL) واختباره
+- مراجعة الترجمات العربية الحالية وتحسين صياغتها
+
+## Contact / للتواصل
+Have a program that needs Arabic localization? Send me a short description of your project at **Ams41@proton.me** and I'll get back to you.
+
+عندك برنامج يحتاج تعريب؟ راسلني بوصف مختصر لمشروعك على **Ams41@proton.me** وأرد عليك.
